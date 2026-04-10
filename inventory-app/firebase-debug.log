@@ -1,0 +1,44 @@
+[debug] [2026-04-10T15:17:33.152Z] ----------------------------------------------------------------------
+[debug] [2026-04-10T15:17:33.155Z] Command:       C:\Program Files\nodejs\node.exe C:\Users\Dell\AppData\Roaming\npm\node_modules\firebase-tools\lib\bin\firebase.js login
+[debug] [2026-04-10T15:17:33.155Z] CLI Version:   15.14.0
+[debug] [2026-04-10T15:17:33.155Z] Platform:      win32
+[debug] [2026-04-10T15:17:33.156Z] Node Version:  v24.14.0
+[debug] [2026-04-10T15:17:33.156Z] Time:          Fri Apr 10 2026 20:47:33 GMT+0530 (India Standard Time)
+[debug] [2026-04-10T15:17:33.156Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2026-04-10T15:17:33.157Z] >>> [apiv2][query] GET https://firebase-public.firebaseio.com/cli.json [none]
+[info] i  The Firebase CLI’s MCP server feature can optionally make use of Gemini in Firebase. Learn more about Gemini in Firebase and how it uses your data: https://firebase.google.com/docs/gemini-in-firebase#how-gemini-in-firebase-uses-your-data 
+[debug] [2026-04-10T15:17:33.860Z] <<< [apiv2][status] GET https://firebase-public.firebaseio.com/cli.json 200
+[debug] [2026-04-10T15:17:33.860Z] <<< [apiv2][body] GET https://firebase-public.firebaseio.com/cli.json {"cloudBuildErrorAfter":1594252800000,"cloudBuildWarnAfter":1590019200000,"defaultNode10After":1594252800000,"minVersion":"3.0.5","node8DeploysDisabledAfter":1613390400000,"node8RuntimeDisabledAfter":1615809600000,"node8WarnAfter":1600128000000}
+[info] 
+[info] i  Firebase optionally collects CLI and Emulator Suite usage and error reporting information to help improve our products. Data is collected in accordance with Google's privacy policy (https://policies.google.com/privacy) and is not used to identify you. 
+[info] 
+[info] i  To change your preferences at any time, run `firebase logout` and `firebase login` again. 
+[info] 
+[info] Visit this URL on this device to log in:
+[info] https://accounts.google.com/o/oauth2/auth?client_id=563584335869-fgrhgmd47bqnekij5i8b5pr03ho849e6.apps.googleusercontent.com&scope=email%20openid%20https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fcloudplatformprojects.readonly%20https%3A%2F%2Fwww.googleapis.com%2Fauth%2Ffirebase%20https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fcloud-platform&response_type=code&state=496516738&redirect_uri=http%3A%2F%2Flocalhost%3A9005
+[info] 
+[info] Waiting for authentication...
+[debug] [2026-04-10T15:20:03.898Z] ----------------------------------------------------------------------
+[debug] [2026-04-10T15:20:03.900Z] Command:       C:\Program Files\nodejs\node.exe C:\Users\Dell\AppData\Roaming\npm\node_modules\firebase-tools\lib\bin\firebase.js init
+[debug] [2026-04-10T15:20:03.900Z] CLI Version:   15.14.0
+[debug] [2026-04-10T15:20:03.900Z] Platform:      win32
+[debug] [2026-04-10T15:20:03.900Z] Node Version:  v24.14.0
+[debug] [2026-04-10T15:20:03.900Z] Time:          Fri Apr 10 2026 20:50:03 GMT+0530 (India Standard Time)
+[debug] [2026-04-10T15:20:03.900Z] ----------------------------------------------------------------------
+[debug] 
+[info] 
+     ######## #### ########  ######## ########     ###     ######  ########
+     ##        ##  ##     ## ##       ##     ##  ##   ##  ##       ##
+     ######    ##  ########  ######   ########  #########  ######  ######
+     ##        ##  ##    ##  ##       ##     ## ##     ##       ## ##
+     ##       #### ##     ## ######## ########  ##     ##  ######  ########
+
+You're about to initialize a Firebase project in this directory:
+
+  C:\react\inventory-app
+
+Before we get started, keep in mind:
+
+  * You are currently outside your home directory
+
